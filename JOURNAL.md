@@ -3,7 +3,7 @@ title: "Eink reader"
 github: "https://github.com/cyao1234/ereader"
 description: "Ultra-low powered ereader that is powered by an stm32u073 and an eink screen"
 created_at: "2026-11-23"
-total_time: "44h 18m"
+total_time: "44h 24m"
 ---
 
 # November 23, 2026: Drew version 1 of the schem
@@ -215,6 +215,14 @@ Wrote bom and readme for the project. Also formatted repo structure. Now the pro
 
 ![](https://fabricate.hackclub-assets.com/cd2de7b93e4d82d4bfdd99e09e988c8ea2c90d8e863c4bb318d502e6933826e7/image-png/image.png)
 Added cart imageAdded cart imageAdded cart imageAdded cart imageAdded cart imageAdded cart imageAdded cart imageAdded cart imageAdded cart imageAdded cart imageAdded cart image
+
+**Total time spent: 6m**
+
+# December 10, 2026: Bom to 2 qty
+
+![](https://fabricate.hackclub-assets.com/08d8ef3b29ccbe68dd06517659aa88acd5a26b5dd27c28a2656a1859983d5af0/image-png/image.png)
+
+Bom to 2 qtyBom to 2 qtyBom to 2 qtyBom to 2 qtyBom to 2 qtyBom to 2 qtyBom to 2 qtyBom to 2 qtyBom to 2 qtyBom to 2 qtyBom to 2 qtyBom to 2 qtyBom to 2 qtyBom to 2 qty
 
 **Total time spent: 6m**
 
